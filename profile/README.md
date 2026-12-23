@@ -18,7 +18,7 @@
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[Machineuse](https://github.com/dotcommoners/machineuse)** — [website](https://docs.dotcommoners.com/machineuse/) | Distributed container management for **browser automation at scale**. Create, schedule, and manage isolated browser instances across many nodes with brokerless NNG messaging, intelligent scheduling, and snapshot-based dormancy. | Python |
+| **[Machineuse](https://github.com/tokenworm/machineuse)** — [website](https://docs.dotcommoners.com/machineuse/) | Distributed container management for **browser automation at scale**. Create, schedule, and manage isolated browser instances across many nodes with brokerless NNG messaging, intelligent scheduling, and snapshot-based dormancy. | Python |
 | **[RevenProx](https://github.com/dotcommoners/revenprox)** — [website](https://docs.dotcommoners.com/revenprox/) | A high-performance, horizontally scalable **Server-Sent Events (SSE) proxy** built in Zig for real-time event streaming at scale — designed for 10M+ concurrent connections across a brokerless NNG mesh. | Zig |
 
 ## What we build
